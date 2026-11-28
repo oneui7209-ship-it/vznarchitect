@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState, useEffect, useCallback } from "react";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Instagram, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -37,6 +38,22 @@ export const Route = createFileRoute("/contact")({
   }),
   component: ContactPage,
 });
+
+const offices = [
+  {
+    label: "Main Office",
+    address: "Old Tehsil Road, Opp. Red Cross Market, Jhajjar (HR.)",
+    mapUrl:
+      "https://www.google.com/maps/search/Old+Tehsil+Road,+Opp.+Red+Cross+Market,+Jhajjar+Haryana",
+  },
+  {
+    label: "Branch Office",
+    address:
+      "Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye, Jhajjar (HR.)",
+    mapUrl:
+      "https://www.google.com/maps/place/VZN+Architect/@28.5078024,76.7472682,17z/data=!3m1!4b1!4m6!3m5!1s0x390d6d326f31573f:0x8cabe8ea949021f6!8m2!3d28.5078024!4d76.7472682!16s%2Fg%2F11nqf481vd?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D",
+  },
+];
 
 function ContactPage() {
   return (
@@ -118,15 +135,10 @@ function ContactPage() {
                     <InfoRow
                       icon={Instagram}
                       label="Follow Instagram"
-                      value="@vznarchitect"
+                      value="@vznarchitect.jhajjar"
                       href="https://www.instagram.com/vznarchitect.jhajjar"
                     />
-                    <InfoRow
-                      icon={MapPin}
-                      label="Studio Location"
-                      value="Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye, Jhajjar (HR.)"
-                      href="https://www.google.com/maps/place/VZN+Architect/@28.5078024,76.7472682,17z/data=!3m1!4b1!4m6!3m5!1s0x390d6d326f31573f:0x8cabe8ea949021f6!8m2!3d28.5078024!4d76.7472682!16s%2Fg%2F11nqf481vd?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D"
-                    />
+                    <OfficeCarousel />
                   </address>
                 </div>
 
@@ -136,14 +148,6 @@ function ContactPage() {
                     className="group inline-flex items-center gap-3 bg-gold-gradient px-8 py-4 text-xs uppercase tracking-[0.2em] text-gold-foreground font-medium hover:gold-glow transition-all duration-500"
                   >
                     Call Now
-                  </a>
-                  <a
-                    href="https://www.google.com/maps/place/VZN+Architect/@28.5078024,76.7472682,17z/data=!3m1!4b1!4m6!3m5!1s0x390d6d326f31573f:0x8cabe8ea949021f6!8m2!3d28.5078024!4d76.7472682!16s%2Fg%2F11nqf481vd?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-3 border border-gold/40 px-8 py-4 text-xs uppercase tracking-[0.2em] text-foreground font-medium hover:border-gold hover:text-gold transition-all duration-500"
-                  >
-                    Get Directions
                   </a>
                 </div>
               </div>
@@ -206,5 +210,76 @@ function InfoRow({
         <div className="text-xs text-foreground leading-relaxed break-words">{value}</div>
       </div>
     </Wrap>
+  );
+}
+
+
+function OfficeCarousel() {
+  const [idx, setIdx] = useState(0);
+
+  const next = useCallback(() => setIdx((i) => (i + 1) % offices.length), []);
+  const prev = useCallback(() => setIdx((i) => (i - 1 + offices.length) % offices.length), []);
+
+  // Auto-rotate every 5 seconds
+  useEffect(() => {
+    const timer = setInterval(next, 5000);
+    return () => clearInterval(timer);
+  }, [next]);
+
+  const office = offices[idx];
+
+  return (
+    <div className="relative">
+      <a
+        href={office.mapUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group flex items-start gap-4 p-4 border border-gold/15 hover:border-gold/50 hover:bg-background transition-all duration-500"
+      >
+        <div className="shrink-0 w-10 h-10 grid place-items-center border border-gold/40 text-gold group-hover:bg-gold group-hover:text-gold-foreground transition-colors">
+          <MapPin size={16} strokeWidth={1.4} />
+        </div>
+        <div className="min-w-0 flex-1">
+          <div className="text-[9px] uppercase tracking-[0.25em] text-gold mb-1">
+            {office.label}
+          </div>
+          <div className="text-xs text-foreground leading-relaxed break-words">
+            {office.address}
+          </div>
+        </div>
+      </a>
+
+      {/* Navigation controls */}
+      <div className="flex items-center justify-between mt-2 px-1">
+        <div className="flex gap-2">
+          {offices.map((_, i) => (
+            <button
+              key={i}
+              onClick={() => setIdx(i)}
+              className={`h-1.5 rounded-full transition-all duration-300 ${
+                i === idx ? "w-6 bg-gold" : "w-1.5 bg-gold/25"
+              }`}
+              aria-label={`Go to office ${i + 1}`}
+            />
+          ))}
+        </div>
+        <div className="flex gap-1">
+          <button
+            onClick={prev}
+            className="w-7 h-7 grid place-items-center border border-gold/25 text-gold/60 hover:text-gold hover:border-gold/50 transition-colors"
+            aria-label="Previous office"
+          >
+            <ChevronLeft size={14} />
+          </button>
+          <button
+            onClick={next}
+            className="w-7 h-7 grid place-items-center border border-gold/25 text-gold/60 hover:text-gold hover:border-gold/50 transition-colors"
+            aria-label="Next office"
+          >
+            <ChevronRight size={14} />
+          </button>
+        </div>
+      </div>
+    </div>
   );
 }

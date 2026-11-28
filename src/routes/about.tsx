@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Where is the studio located?",
-    a: "Our studio is located in Mahaveer Market, Near Cooperative Bank, Opposite Mini Sachivalaya, Dadri Toye, Jhajjar, Haryana. We serve clients across Jhajjar, Rohtak, Gurugram, and the wider Delhi NCR area.",
+    a: "Our main office is at Old Tehsil Road, Opp. Red Cross Market, Jhajjar, Haryana. We also have a branch at Mahaveer Market, Near Cooperative Bank, Opposite Mini Sachivalaya, Dadri Toye, Jhajjar. We serve clients across Jhajjar, Rohtak, Gurugram, and the wider Delhi NCR area.",
   },
   {
     q: "What is your architectural philosophy?",

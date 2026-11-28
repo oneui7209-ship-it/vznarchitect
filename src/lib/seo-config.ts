@@ -19,6 +19,14 @@ export const BUSINESS = {
   email: "veersingh11919@gmail.com",
   url: SITE_URL,
   address: {
+    street: "Old Tehsil Road, Opp. Red Cross Market",
+    locality: "Jhajjar",
+    region: "Haryana",
+    regionCode: "HR",
+    postalCode: "124103",
+    country: "IN",
+  },
+  branchAddress: {
     street: "Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye",
     locality: "Jhajjar",
     region: "Haryana",

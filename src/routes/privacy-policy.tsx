@@ -157,7 +157,10 @@ function PrivacyPolicyPage() {
                   </p>
                   <p>Founder &amp; Principal: Parveen (Veer)</p>
                   <p>
-                    Address: Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri
+                    Address: Old Tehsil Road, Opp. Red Cross Market, Jhajjar, HR. (Main Office)
+                  </p>
+                  <p>
+                    Branch: Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri
                     Toye, Jhajjar, HR.
                   </p>
                   <p>Phone: +91 89500 78109</p>

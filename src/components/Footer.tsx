@@ -1,4 +1,17 @@
-import { Instagram, Mail, Phone, MapPin, ArrowUp } from "lucide-react";
+import { useState, useEffect, useCallback } from "react";
+import { Instagram, Mail, Phone, MapPin, ArrowUp, ChevronLeft, ChevronRight } from "lucide-react";
+
+const offices = [
+  {
+    label: "Main Office",
+    address: "Old Tehsil Road, Opp. Red Cross Market, Jhajjar (HR.)",
+  },
+  {
+    label: "Branch Office",
+    address:
+      "Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye, Jhajjar (HR.)",
+  },
+];
 import logo from "@/assets/vzn-logo.png";
 import { Link } from "@tanstack/react-router";
 
@@ -110,10 +123,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={13} className="text-gold mt-1 shrink-0" />
-                <span className="leading-relaxed">
-                  Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye, Jhajjar
-                  (HR.)
-                </span>
+                <FooterOfficeCarousel />
               </li>
             </ul>
           </div>
@@ -149,5 +159,39 @@ export function Footer() {
         <ArrowUp size={18} />
       </button>
     </footer>
+  );
+}
+
+function FooterOfficeCarousel() {
+  const [idx, setIdx] = useState(0);
+
+  const next = useCallback(() => setIdx((i) => (i + 1) % offices.length), []);
+
+  useEffect(() => {
+    const timer = setInterval(next, 4000);
+    return () => clearInterval(timer);
+  }, [next]);
+
+  const office = offices[idx];
+
+  return (
+    <div className="min-w-0">
+      <div className="text-[9px] uppercase tracking-[0.2em] text-gold/70 mb-0.5">
+        {office.label}
+      </div>
+      <span className="leading-relaxed">{office.address}</span>
+      <div className="flex gap-1.5 mt-1.5">
+        {offices.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => setIdx(i)}
+            className={`h-1 rounded-full transition-all duration-300 ${
+              i === idx ? "w-4 bg-gold" : "w-1 bg-gold/25"
+            }`}
+            aria-label={`Show office ${i + 1}`}
+          />
+        ))}
+      </div>
+    </div>
   );
 }
