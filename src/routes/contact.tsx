@@ -119,7 +119,7 @@ function ContactPage() {
                       icon={Instagram}
                       label="Follow Instagram"
                       value="@vznarchitect"
-                      href="https://instagram.com/vznarchitect"
+                      href="https://www.instagram.com/vznarchitect.jhajjar"
                     />
                     <InfoRow
                       icon={MapPin}

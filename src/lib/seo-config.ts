@@ -34,7 +34,7 @@ export const BUSINESS = {
     "Mo-Sa 09:00-19:00",
   ],
   socialProfiles: [
-    "https://instagram.com/vznarchitect",
+    "https://www.instagram.com/vznarchitect.jhajjar",
   ],
   googleMapsUrl:
     "https://www.google.com/maps/place/VZN+Architect/@28.5078024,76.7472682,17z/data=!3m1!4b1!4m6!3m5!1s0x390d6d326f31573f:0x8cabe8ea949021f6!8m2!3d28.5078024!4d76.7472682!16s%2Fg%2F11nqf481vd",

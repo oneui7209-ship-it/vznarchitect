@@ -28,7 +28,7 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3 mt-6">
               {[
-                { I: Instagram, href: "https://instagram.com/vznarchitect", l: "Instagram" },
+                { I: Instagram, href: "https://www.instagram.com/vznarchitect.jhajjar", l: "Instagram" },
                 { I: Mail, href: "mailto:veersingh11919@gmail.com", l: "Email" },
                 { I: Phone, href: "tel:8950078109", l: "Phone" },
               ].map(({ I, href, l }) => (
@@ -136,18 +136,7 @@ export function Footer() {
               </Link>
             </div>
           </div>
-          <div className="md:text-right leading-relaxed">
-            Designed & Developed by{" "}
-            <a
-              href="mailto:partikyadav140@gmail.com"
-              className="text-gold hover:text-gold-soft transition-colors font-medium underline decoration-gold/30 underline-offset-4"
-            >
-              Pratikk Yadav
-            </a>
-            <span className="hidden md:inline"> · </span>
-            <br className="md:hidden" />
-            <span className="text-[10px] opacity-75">partikyadav140@gmail.com</span>
-          </div>
+
         </div>
       </div>
 
