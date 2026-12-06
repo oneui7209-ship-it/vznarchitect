@@ -39,19 +39,20 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
+const OFFICE_MAP_URL =
+  "https://www.google.com/maps/place/VZN+Architect/@28.6042136,76.6496567,17z/data=!3m1!4b1!4m6!3m5!1s0x390d71005e25ed7d:0xe2bc0a2235d51b99!8m2!3d28.6042136!4d76.6496567!16s%2Fg%2F11_1wf5vph?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D";
+
 const offices = [
   {
     label: "Main Office",
     address: "Old Tehsil Road, Opp. Red Cross Market, Jhajjar (HR.)",
-    mapUrl:
-      "https://www.google.com/maps/place/VZN+Architect/@28.6042136,76.6496567,17z/data=!3m1!4b1!4m6!3m5!1s0x390d71005e25ed7d:0xe2bc0a2235d51b99!8m2!3d28.6042136!4d76.6496567!16s%2Fg%2F11_1wf5vph?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+    mapUrl: OFFICE_MAP_URL,
   },
   {
     label: "Branch Office",
     address:
       "Mahaveer Market, Near Cooperative Bank, Opp. Mini Sachivalaya, Dadri Toye, Jhajjar (HR.)",
-    mapUrl:
-      "https://www.google.com/maps/place/VZN+Architect/@28.5078024,76.7472682,17z/data=!3m1!4b1!4m6!3m5!1s0x390d6d326f31573f:0x8cabe8ea949021f6!8m2!3d28.5078024!4d76.7472682!16s%2Fg%2F11nqf481vd?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D",
+    mapUrl: OFFICE_MAP_URL,
   },
 ];
 
