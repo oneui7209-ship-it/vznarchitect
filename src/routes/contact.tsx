@@ -163,7 +163,7 @@ function ContactPage() {
                   <div className="w-full h-full border border-gold/15 overflow-hidden shadow-2xl relative group bg-surface">
                     <iframe
                       title="VZN Architect studio location on Google Maps — Old Tehsil Road, Jhajjar, Haryana"
-                      src="https://www.google.com/maps?q=28.6042136,76.6496567&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.851028158772!2d76.64972159999999!3d28.6042456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d71005e25ed7d%3A0xe2bc0a2235d51b99!2sVZN%20Architect!5e0!3m2!1sen!2sin!4v1796564698398!5m2!1sen!2sin"
                       className="w-full h-full border-0"
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"
