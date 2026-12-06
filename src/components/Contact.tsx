@@ -7,7 +7,7 @@ const offices = [
     label: "Main Office",
     address: "Old Tehsil Road, Opp. Red Cross Market, Jhajjar (HR.)",
     mapUrl:
-      "https://www.google.com/maps/search/Old+Tehsil+Road,+Opp.+Red+Cross+Market,+Jhajjar+Haryana",
+      "https://www.google.com/maps/place/VZN+Architect/@28.6042136,76.6496567,17z/data=!3m1!4b1!4m6!3m5!1s0x390d71005e25ed7d:0xe2bc0a2235d51b99!8m2!3d28.6042136!4d76.6496567!16s%2Fg%2F11_1wf5vph?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
   },
   {
     label: "Branch Office",
@@ -80,7 +80,7 @@ export function Contact() {
             <div className="relative w-full max-w-[380px] aspect-square overflow-hidden border border-gold/20 shadow-2xl group bg-surface">
               <iframe
                 title="VZN Architect location map"
-                src="https://www.google.com/maps?q=28.5078024,76.7472682&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                src="https://www.google.com/maps?q=28.6042136,76.6496567&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

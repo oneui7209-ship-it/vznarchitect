@@ -44,7 +44,7 @@ const offices = [
     label: "Main Office",
     address: "Old Tehsil Road, Opp. Red Cross Market, Jhajjar (HR.)",
     mapUrl:
-      "https://www.google.com/maps/search/Old+Tehsil+Road,+Opp.+Red+Cross+Market,+Jhajjar+Haryana",
+      "https://www.google.com/maps/place/VZN+Architect/@28.6042136,76.6496567,17z/data=!3m1!4b1!4m6!3m5!1s0x390d71005e25ed7d:0xe2bc0a2235d51b99!8m2!3d28.6042136!4d76.6496567!16s%2Fg%2F11_1wf5vph?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
   },
   {
     label: "Branch Office",
@@ -162,8 +162,8 @@ function ContactPage() {
                   {/* Map Container */}
                   <div className="w-full h-full border border-gold/15 overflow-hidden shadow-2xl relative group bg-surface">
                     <iframe
-                      title="VZN Architect studio location on Google Maps — Mahaveer Market, Jhajjar, Haryana"
-                      src="https://www.google.com/maps?q=28.5078024,76.7472682&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                      title="VZN Architect studio location on Google Maps — Old Tehsil Road, Jhajjar, Haryana"
+                      src="https://www.google.com/maps?q=28.6042136,76.6496567&t=&z=17&ie=UTF8&iwloc=&output=embed"
                       className="w-full h-full border-0"
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"

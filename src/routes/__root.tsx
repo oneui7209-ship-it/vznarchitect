@@ -115,8 +115,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         // Geo meta tags for local SEO
         { name: "geo.region", content: "IN-HR" },
         { name: "geo.placename", content: "Jhajjar" },
-        { name: "geo.position", content: "28.5078024;76.7472682" },
-        { name: "ICBM", content: "28.5078024, 76.7472682" },
+        { name: "geo.position", content: "28.6042136;76.6496567" },
+        { name: "ICBM", content: "28.6042136, 76.6496567" },
       ],
       links: [
         { rel: "icon", type: "image/png", sizes: "48x48", href: "/favicon-48x48.png" },
